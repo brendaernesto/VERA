@@ -1,0 +1,126 @@
+:root {
+  --verde: #2F4F3E;
+  --bege: #E8E3D9;
+  --off: #F6F5F2;
+  --preto: #1E1E1E;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: var(--off);
+  color: var(--preto);
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--verde);
+}
+
+.logo-img {
+  height: 40px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: var(--preto);
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--verde);
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: var(--bege);
+}
+
+/* BOTÃO */
+.btn {
+  background: var(--verde);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* GRID PRODUTOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* PRODUTO */
+.produto-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.produto-container img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.produto-info {
+  max-width: 400px;
+}
+
+/* INPUTS */
+input, select {
+  padding: 10px;
+  width: 100%;
+  margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: var(--verde);
+  color: white;
+  margin-top: 50px;
+}
